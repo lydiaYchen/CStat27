@@ -49,12 +49,12 @@ Week 3 (Mar 9) | Hypothesis Testing | STAT 415 - lesson 6/7 | Lab
 Week 4 (Mar 16) | DoE - one factor | STAT 415 - lesson 10/12 | Lab
 Week 5 (Mar 23) | DoE - 2^k | STAT 415 - lesson 13 | Lab
 Week 6 (Mar 30) | no class (Easter break) | | no lab
-Week 7 (Apr 6) | DoE - fractional | STAT 415 - lesson 14 | Lab
-Week 8 (Apr 13) | Regression | | Project lab 1
-Week 9 (Apr 20) | Introduction to DL | | Project lab 2
+Week 7 (Apr 6) |Regression |  | Project lab 1
+Week 8 (Apr 13) | Logistic Regression | | Project lab 2
+Week 9 (Apr 20) | Introduction to DL | | Project lab 3
 Week 10 (Apr 27) | **Exam 1 (Part I)** | | 
-Week 11 (May 4) | Stochastic Gradient Descent | | Project lab 3
-Week 12 (May 11) | CNN | | Project lab 4
-Week 13 (May 18) | Autoencoder | | Project lab 5
+Week 11 (May 4) | Stochastic Gradient Descent | | Project lab 4
+Week 12 (May 11) | CNN | | Project lab 5
+Week 13 (May 18) | Autoencoder | | Project lab 6
 Week 14 (May 25) | no class (self-study for Exam 2) | | no lab
 Week 15 (Jun 1) | **Exam 2 (Part II)** | |
