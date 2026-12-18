@@ -11,8 +11,8 @@ The course has two modules:
 Part I focuses more on theory, and Part II focuses on applications.
 
 Three items make up the final grade :dart:
-- **Exam 1 (40%)**: covers Part I (Estimator → Fractional DoE), on April 20.
-- **Exam 2 (40%)**: covers Part II (Regression → Autoencoder), on May 25.
+- **Exam 1 (40%)**: covers Part I (Estimator → Fractional DoE), on April 27.
+- **Exam 2 (40%)**: covers Part II (Regression → Autoencoder), on June 1.
 - **Small project (20%)**: the lab sessions in Part II are mainly for working on the project. The project is handled offline: there are no in-class project presentations or evaluations. Details and the submission deadline will be shared directly with enrolled students.
 
 ## 2. <a name='Onlinematerials'></a>Online materials
@@ -51,10 +51,10 @@ Week 5 (Mar 23) | DoE - one factor | STAT 415 - lesson 10/12 | Lab
 Week 6 (Mar 30) | no class (Easter break) | | no lab
 Week 7 (Apr 6) | DoE - 2^k | STAT 415 - lesson 13 | Lab
 Week 8 (Apr 13) | DoE - fractional | STAT 415 - lesson 14 | Lab
-Week 9 (Apr 20) | Regression | | **Exam 1 (Part I)**
-Week 10 (Apr 27) | Introduction to DL | | Project lab
+Week 9 (Apr 20) | Regression + Introduction to DL (double lecture) | | 
+Week 10 (Apr 27) | **Exam 1 (Part I)** | | Project lab
 Week 11 (May 4) | Stochastic Gradient Descent | | Project lab
 Week 12 (May 11) | CNN | | Project lab
 Week 13 (May 18) | Autoencoder | | Project lab
-Week 14 (May 25) | Recap | | **Exam 2 (Part II)**
-Week 15 (Jun 1) | Q&A | | Project lab
+Week 14 (May 25) | Self-study and office hours Q&A | | 
+Week 15 (Jun 1) | **Exam 2 (Part II)** | |
